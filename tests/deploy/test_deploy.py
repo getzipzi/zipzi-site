@@ -159,6 +159,15 @@ class FilesystemTests(unittest.TestCase):
         self.assertFalse(self.installer.active_path.exists())
         self.assertTrue((self.base / 'backups' / receipt['transaction'] / 'before/index.html').exists())
 
+    def test_nested_guide_deploy_and_rollback(self):
+        name = 'zh-cn/guide/mesh-edit/index.html'
+        site = {**site_fixture(), **{route: b'guide' for route in p.GUIDE}}
+        receipt = self.installer.deploy(COMMIT, site)
+        self.assertEqual((self.root / name).read_bytes(), b'guide')
+        self.installer.rollback(receipt['transaction'], COMMIT)
+        self.assertFalse((self.root / name).exists())
+        self.assertFalse(p.allowed('zh-cn/guide/unknown/index.html'))
+
     def test_index_switches_last_and_failure_rolls_back(self):
         seen = []
         def fail_after_switch(name):

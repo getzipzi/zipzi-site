@@ -19,6 +19,8 @@ FIXED = frozenset({
 })
 LOCALES = ('ja', 'zh-tw', 'en', 'ko', 'zh-cn')
 LOCALIZED = frozenset(f'{locale}/{page}' for locale in LOCALES for page in ('index.html', '404.html'))
+GUIDE_TOPICS = ('what-is-zipzi', 'install', 'import', 'export', 'mesh-edit', 'glue', 'modeling')
+GUIDE = {'zh-cn/guide/index.html', *(f'zh-cn/guide/{topic}/index.html' for topic in GUIDE_TOPICS)}
 ASSET = re.compile(r"_astro/[A-Za-z0-9_-]+\.[A-Za-z0-9_.-]+\.(?:css|js|webp|png|jpg)\Z")
 METADATA = frozenset({"manifest.json", "source.json", "SHA256SUMS", "DEPLOYMENT.txt"})
 
@@ -32,7 +34,7 @@ def digest(data: bytes) -> str:
 
 
 def allowed(path: str) -> bool:
-    return isinstance(path, str) and (path in FIXED or path in LOCALIZED or bool(ASSET.fullmatch(path))) and ".." not in path
+    return isinstance(path, str) and (path in FIXED or path in LOCALIZED or path in GUIDE or bool(ASSET.fullmatch(path))) and ".." not in path
 
 
 def immutable(path: str) -> bool:

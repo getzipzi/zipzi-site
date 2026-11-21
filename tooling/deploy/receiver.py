@@ -192,11 +192,14 @@ class Installer:
         if not allowed(relative):
             raise Rejected('target-outside-static-allowlist')
         target = self.root / relative
-        parent = target.parent
-        if not parent.exists() and create:
-            parent.mkdir(mode=0o755)
-            os.chmod(parent, 0o755)
-        if parent.exists():
+        parent = self.root
+        for directory in Path(relative).parts[:-1]:
+            parent = parent / directory
+            if not parent.exists() and not parent.is_symlink():
+                if not create:
+                    break
+                parent.mkdir(mode=0o755)
+                os.chmod(parent, 0o755)
             secure(parent, self.owner)
         if target.exists() or target.is_symlink():
             secure(target, self.owner)

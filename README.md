@@ -6,7 +6,7 @@ The site is a static Astro project adapted from [AstroWind](https://github.com/a
 
 ## Local development
 
-Use **Node 24.16.0** and npm. This version satisfies the pinned Astro and ESLint dependencies; Node 24.12.0 is too old for the template's Astro lint plugins. The complete dependency graph is committed in `package-lock.json`. Security fixes update the inherited baseline to Astro 7.4.3, js-yaml 4.3.2, Sharp 0.35.5, and compatible transitive versions; provenance remains recorded in NOTICE. Install only from the official npm registry; dependency lifecycle scripts are not required by this build.
+Use **Node 24.16.0** and npm. This version satisfies the pinned Astro and ESLint dependencies; Node 24.12.0 is too old for the template's Astro lint plugins. The complete dependency graph is committed in `package-lock.json`. Security fixes update the inherited baseline to Astro 7.4.13, js-yaml 4.3.2, Sharp 0.35.5, and compatible transitive versions; provenance remains recorded in NOTICE. Install only from the official npm registry; dependency lifecycle scripts are not required by this build.
 
 ```sh
 npm ci --ignore-scripts --registry=https://registry.npmjs.org
@@ -37,7 +37,7 @@ On a Linux CI runner, `npx playwright install --with-deps chromium` installs the
 
 Homepage browser titles explain the product: **Zipzi 2D — 开源二维建模与动画 | Live2D Cubism Editor 替代品** in Simplified Chinese and **Zipzi 2D — Open Source Live2D Cubism Editor Alternative** in English, with Japanese, Traditional Chinese and Korean equivalents. Custom public page titles include Zipzi 2D through the shared title template, and Open Graph/Twitter titles match the browser title. The product brand and `site.name` remain Zipzi 2D.
 
-Each language has a homepage and an error page. There are no example blog, legal, pricing, customer, or CMS pages. Structured data describes the verified software, source repository, component licensing and website without ratings, offers, or fabricated metrics. The platform description explicitly identifies Windows as a development prototype.
+Each language has a homepage and an error page. The Simplified Chinese [Cubism migration guide](docs/zh-cn/user-guide.md) is available at `/zh-cn/guide/`. There are no example blog, legal, pricing, customer, or CMS pages. Structured data describes the verified software, source repository, component licensing and website without ratings, offers, or fabricated metrics. The platform description explicitly identifies Windows as a development prototype.
 
 The homepage uses the real Cat-model editor screenshot linked by the product README. Its full 2204 × 1486 frame is preserved, with responsive WebP images and a high-quality JPEG for the full-size link and social previews. Navigation and footer use the current `zipzi-logo.svg` artwork from the editor branding assets as a shared inline SVG; favicon and Apple touch icon are rendered from that same source. See [asset provenance](docs/assets.md) for exact source paths, hashes, selection notes and optimization details. No stock photography, remote fonts, analytics, external scripts or runtime API calls are shipped. System fonts are used.
 
@@ -75,7 +75,7 @@ Generic deployment source and offline tests are reviewed in Git. Credentials, en
 
 ## Promotion and SEO
 
-All five languages share the open-source Live2D Cubism Editor alternative positioning, with localized titles, descriptions, H1s and social metadata. Homepage canonical URLs, reciprocal hreflang, sitemap and noindex error pages remain generated from the production origin. Each sitemap entry also declares all five language alternatives, using the same language registry as the page metadata. Open Graph declares the four other supported locales. Software/source-code structured data links to the actual repository and component licensing rather than assigning one license to the whole project; each localized WebPage links to its website and software entities.
+All five languages share the open-source Live2D Cubism Editor alternative positioning, with localized titles, descriptions, H1s and social metadata. Homepage canonical URLs, reciprocal hreflang, sitemap and noindex error pages remain generated from the production origin. Each homepage sitemap entry also declares all five language alternatives, using the same language registry as the page metadata. Open Graph declares the four other supported locales. Software/source-code structured data links to the actual repository and component licensing rather than assigning one license to the whole project; each localized WebPage links to its website and software entities.
 
 The hero explains 2D modeling, deformation and keyframe animation and displays the editor/SDK licenses next to the download action. The open-source section explains how the GPL-3.0-only editor and MIT SDK let creators inspect, modify and integrate their tools. The FAQ clarifies that using Zipzi itself does not require purchasing Cubism Editor, while preserving Alpha maturity, component license obligations and the limits of Cubism migration claims. It does not promise feature parity, file/runtime compatibility, or unrestricted third-party assets. Navigation and footer pair the existing app icon with the official product SVG wordmark; see the asset provenance record.
 

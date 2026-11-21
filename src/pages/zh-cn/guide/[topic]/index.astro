@@ -1,0 +1,30 @@
+---
+import { SITE } from 'astrowind:config';
+
+export function getStaticPaths() {
+  const sections = {
+    'what-is-zipzi': 'zipzi-2d-是什么',
+    install: '如何安装',
+    import: '我手里的文件该从哪里导入',
+    export: '做完之后怎样交付',
+    'mesh-edit': 'mesh-edit',
+    glue: 'glue',
+    modeling: '建模操作差异速查',
+  };
+  return Object.entries(sections).map(([topic, anchor]) => ({ params: { topic }, props: { anchor } }));
+}
+const destination = '/zh-cn/guide/#' + encodeURIComponent(Astro.props.anchor);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cubism 用户迁移指南 | Zipzi 2D</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={new URL('/zh-cn/guide/', SITE.site).href} />
+    <meta http-equiv="refresh" content={'0;url=' + destination} />
+  </head>
+  <body><a href={destination}>前往指南对应章节</a></body>
+</html>

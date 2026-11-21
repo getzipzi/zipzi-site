@@ -20,6 +20,7 @@ const title = pageTitle
   : t(METADATA.title?.default ?? SITE.name);
 const ogImage = METADATA.openGraph?.images?.[0];
 if (!ogImage || !SITE.site) throw new Error('Missing site origin or Open Graph image');
+const isHome = Astro.url.pathname === language(locale).path;
 const image = new URL(ogImage.url, SITE.site).href;
 ---
 
@@ -34,7 +35,7 @@ const image = new URL(ogImage.url, SITE.site).href;
     optional: {
       description,
       locale: language(locale).og,
-      localeAlternate: languages.filter((entry) => entry.code !== locale).map((entry) => entry.og),
+      localeAlternate: isHome ? languages.filter((entry) => entry.code !== locale).map((entry) => entry.og) : undefined,
       siteName: SITE.name,
     },
     image: {
@@ -52,7 +53,8 @@ const image = new URL(ogImage.url, SITE.site).href;
 <meta name="twitter:image:alt" content={t('Zipzi 2D README 中的猫模型与网格编辑界面')} />
 
 {
-  robots.index !== false &&
+  isHome &&
+    robots.index !== false &&
     languages.map((entry) => <link rel="alternate" hreflang={entry.lang} href={new URL(entry.path, SITE.site).href} />)
 }
-{robots.index !== false && <link rel="alternate" hreflang="x-default" href={new URL('/', SITE.site).href} />}
+{isHome && robots.index !== false && <link rel="alternate" hreflang="x-default" href={new URL('/', SITE.site).href} />}

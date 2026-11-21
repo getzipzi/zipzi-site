@@ -9,7 +9,10 @@ export default defineConfig({
   build: { format: 'preserve', inlineStylesheets: 'never' },
   integrations: [
     sitemap({
-      filter: (page) => !/(?:^|\/)404(?:\.html|\/|$)/.test(new URL(page).pathname) && new URL(page).pathname !== '/en/',
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        return !/(?:^|\/)404(?:\.html|\/|$)/.test(path) && path !== '/en/' && !/^\/zh-cn\/guide\/[^/]+/.test(path);
+      },
       i18n: {
         defaultLocale: 'en',
         locales: Object.fromEntries(languages.map(({ code, lang }) => [code, lang])),

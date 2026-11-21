@@ -96,3 +96,7 @@ The receiver allows up to five minutes to receive the bounded archive, and the S
 English now owns the root homepage, default error page and x-default. Simplified Chinese moves to `/zh-cn/`. Legacy `/en/` is a noindex redirect with a canonical root link; its English error page is retained for existing routing and rollback. The sitemap contains only the five canonical homepages.
 
 The protocol additionally allows exactly `zh-cn/index.html` and `zh-cn/404.html`, requires both together with the existing localized files for new releases, and continues accepting complete earlier language releases for rollback. The server protocol and Chinese Nginx error routes were backed up and installed under the deployment lock. The Nginx policy baseline is `529983378e50b763ecfc5e002470fcfb5210781cb7d3005fb57791b1be5aaf19`; the pre-change backup is `/var/backups/zipzi-site/ci/english-main-20261108T095531Z`. Other routes, authentication and credentials are unchanged.
+
+## Simplified Chinese guide (2026-11-21)
+
+The canonical guide lives at `/zh-cn/guide/`. Seven historical topic URLs redirect to their respective sections. The server protocol allows the eight corresponding HTML files, and the receiver creates their nested directories under the deployment lock. The previous receiver and protocol are backed up in `/var/backups/zipzi-site/ci/guide-receiver-20261121T064820Z-1x4nvizo`.

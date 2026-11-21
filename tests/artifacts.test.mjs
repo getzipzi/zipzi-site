@@ -81,7 +81,10 @@ test('Real robots and well-formed sitemap files contain only canonical public pa
   }
   const parsed = new XMLParser().parse(await readFile('dist/sitemap.xml', 'utf8'));
   const urls = [parsed.urlset.url].flat().map((item) => item.loc);
-  assert.deepEqual(urls.sort(), ['/', '/zh-cn/', '/ja/', '/ko/', '/zh-tw/'].map((route) => origin + route).sort());
+  assert.deepEqual(
+    urls.sort(),
+    ['/', '/zh-cn/', '/zh-cn/guide/', '/ja/', '/ko/', '/zh-tw/'].map((route) => origin + route).sort()
+  );
   const localized = new XMLParser({ ignoreAttributes: false }).parse(await readFile('dist/sitemap.xml', 'utf8'));
   const expectedAlternates = [
     ['zh-CN', '/zh-cn/'],
@@ -93,6 +96,11 @@ test('Real robots and well-formed sitemap files contain only canonical public pa
     .map(([lang, path]) => `${lang}:${origin}${path}`)
     .sort();
   for (const entry of localized.urlset.url) {
+    if (entry.loc.startsWith(origin + '/zh-cn/guide/')) {
+      const alternates = [entry['xhtml:link'] ?? []].flat();
+      assert.ok(alternates.every((link) => link['@_href'] === entry.loc));
+      continue;
+    }
     assert.deepEqual(
       entry['xhtml:link'].map((link) => `${link['@_hreflang']}:${link['@_href']}`).sort(),
       expectedAlternates,

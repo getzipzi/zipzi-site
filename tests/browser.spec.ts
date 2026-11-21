@@ -261,3 +261,29 @@ test('English is the main site and legacy English links preserve anchors', async
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://zipzi2d.com/');
 });
+
+test('Chinese guide opens from navigation with every section on the same page', async ({ page }) => {
+  await page.goto('/zh-cn/');
+  const menu = page.getByRole('button', { name: '打开导航' });
+  if (await menu.isVisible()) await menu.click();
+  await page.getByRole('link', { name: '用户指南' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cubism 用户迁移指南');
+  const contents = page.getByRole('navigation', { name: '指南目录' });
+  const links = contents.getByRole('link');
+  await expect(links).toHaveCount(7);
+  for (const link of await links.all()) {
+    const title = await link.innerText();
+    const section = page.getByRole('heading', { level: 2, name: title, exact: true });
+    await expect(link).toHaveAttribute('href', '#' + (await section.getAttribute('id')));
+  }
+  await contents.getByRole('link', { name: 'Mesh Edit', exact: true }).click();
+  await expect(page.locator(':target')).toHaveText('Mesh Edit');
+  await page.getByRole('link', { name: '连接网格与调整 Glue 权重' }).click();
+  await expect(page.locator(':target')).toHaveText('Glue');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  for (const oldTopic of ['what-is-zipzi', 'install', 'import', 'export', 'mesh-edit', 'glue', 'modeling']) {
+    await page.goto('/zh-cn/guide/' + oldTopic + '/');
+    await expect(page).toHaveURL(/\/zh-cn\/guide\/#.+$/);
+    await expect(page.locator('article h2:target')).toHaveCount(1);
+  }
+});
