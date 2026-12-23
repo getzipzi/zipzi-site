@@ -162,12 +162,12 @@ test('right-side GitHub text link and all download actions navigate to the reque
 
 test('new editor screenshot keeps its full frame and a readable full-size destination', async ({ page, request }) => {
   await page.goto('/zh-cn/');
-  const screenshot = page.getByRole('img', { name: /猫模型图层/ });
+  const screenshot = page.getByRole('img', { name: /角色骨骼动画/ });
   await expect(screenshot).toBeVisible();
   expect(
     await screenshot.evaluate((image) => {
       const rect = image.getBoundingClientRect();
-      return Math.abs(rect.width / rect.height - 2204 / 1486) < 0.01;
+      return Math.abs(rect.width / rect.height - 1896 / 1272) < 0.01;
     })
   ).toBe(true);
   const original = page.getByRole('link', { name: '查看完整的 Zipzi 编辑器截图（新标签页）' });

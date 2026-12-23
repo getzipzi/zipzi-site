@@ -214,14 +214,14 @@ test('All manifest bytes match, source files stay private, and output meets size
 test('Current product artwork is traceable and all browser/share images use the refreshed assets', async () => {
   for (const [path, hash, width, height] of [
     [
-      'src/assets/images/editor-screenshot.png',
-      'c053ba12bbb4af898836a318d3f8fddd85d07862637289ccb6b470db677cbee8',
-      2204,
-      1486,
+      'src/assets/images/editor-screenshot.webp',
+      'f9f56252a5276b80874a343968443b36b83c23734d930e49fa2e8e11f436d585',
+      1896,
+      1272,
     ],
   ]) {
     const bytes = await readFile(path);
-    assert.equal(createHash('sha256').update(bytes).digest('hex'), hash, 'Preserve the reviewed product original');
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), hash, 'Match the reviewed product screenshot');
     const image = await sharp(bytes).metadata();
     assert.equal(image.width, width);
     assert.equal(image.height, height);
@@ -288,7 +288,7 @@ test('Current product artwork is traceable and all browser/share images use the 
   for (const [path, width, height] of [
     ['dist/favicon.png', 96, 96],
     ['dist/apple-touch-icon.png', 180, 180],
-    ['dist/media/editor-screenshot.jpg', 2204, 1486],
+    ['dist/media/editor-screenshot.jpg', 1896, 1272],
   ]) {
     const image = await sharp(path).metadata();
     assert.equal(image.width, width);
@@ -301,12 +301,12 @@ test('Current product artwork is traceable and all browser/share images use the 
     const expected = await sharp(Buffer.from(svg)).resize(size, size).png().toBuffer();
     assert.deepEqual(await readFile(path), expected, 'Raster browser icons derive from the correct SVG');
   }
-  assert.equal(meta('og:image:width'), '2204');
-  assert.equal(meta('og:image:height'), '1486');
+  assert.equal(meta('og:image:width'), '1896');
+  assert.equal(meta('og:image:height'), '1272');
   const screenshot = nodes.find((node) => node.tagName === 'img');
   assert.ok(screenshot);
-  assert.equal(attrs(screenshot).width, '2204');
-  assert.equal(attrs(screenshot).height, '1486');
+  assert.equal(attrs(screenshot).width, '1896');
+  assert.equal(attrs(screenshot).height, '1272');
   assert.equal(attrs(screenshot).srcset.split(',').length, 4);
   for (const obsolete of ['editor-modeling', 'favicon.svg', '内置测试场景', '双菱形', '.kasane'])
     assert.ok(!html.includes(obsolete), `Old artwork metadata: ${obsolete}`);

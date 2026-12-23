@@ -42,7 +42,7 @@ const image = new URL(ogImage.url, SITE.site).href;
       url: image,
       width: ogImage.width,
       height: ogImage.height,
-      alt: t('Zipzi 2D README 中的猫模型与网格编辑界面'),
+      alt: t('Zipzi 2D 编辑器中的角色骨骼动画，画布上选中了骨骼旋转控件，下方显示关键帧时间轴。'),
     },
   }}
   twitter={{ card: 'summary_large_image' }}
@@ -50,7 +50,10 @@ const image = new URL(ogImage.url, SITE.site).href;
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={image} />
-<meta name="twitter:image:alt" content={t('Zipzi 2D README 中的猫模型与网格编辑界面')} />
+<meta
+  name="twitter:image:alt"
+  content={t('Zipzi 2D 编辑器中的角色骨骼动画，画布上选中了骨骼旋转控件，下方显示关键帧时间轴。')}
+/>
 
 {
   isHome &&

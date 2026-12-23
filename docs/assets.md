@@ -4,12 +4,11 @@ Repository: `getzipzi/zipzi-2d` (public). Reviewed default-branch commit: **`1b4
 
 ## Editor screenshot
 
-- Source: [`docs/editor-screenshot.png`](https://github.com/getzipzi/zipzi-2d/blob/1b4e9f66903c9d83b82f51838408146fad06c643/docs/editor-screenshot.png), the image referenced by the root README.
-- Git blob: `73ce599ffb04a878cd5368c7c3324f11b3e87443`.
-- Original: 2204 × 1486 PNG; SHA256 `c053ba12bbb4af898836a318d3f8fddd85d07862637289ccb6b470db677cbee8`.
-- Exact original retained at `src/assets/images/editor-screenshot.png`.
-- The actual pixels show the Cat model, ear mesh, layers and parameter/property panels. This is a real editor capture, not the previous geometric test scene or a recreated UI.
-- Astro generates WebP variants at 640, 960, 1440 and 2204 pixels, quality 90, without cropping. `public/media/editor-screenshot.jpg` preserves the full resolution at JPEG quality 92 for the full-size link and Open Graph/Twitter metadata. No artwork or UI content is altered.
+- The supplied editor capture is stored at `docs/editor-screenshot.webp` in the local `zipzi-2d` working tree and referenced by the product README.
+- Git blob `0e86de2b331e8e52f646a4e42c047ba43d41608d`.
+- The 1896 × 1272 lossless WebP has SHA256 `f9f56252a5276b80874a343968443b36b83c23734d930e49fa2e8e11f436d585`. The site uses the same file at `src/assets/images/editor-screenshot.webp`.
+- The capture shows character rig animation, with a bone rotation control on the canvas, the bone inspector on the right, and the keyframe timeline below.
+- Astro generates uncropped WebP variants at 640, 960, 1440 and 1896 pixels at quality 90. `public/media/editor-screenshot.jpg` retains the full resolution at JPEG quality 92 for the image link and Open Graph and Twitter previews.
 
 ## Brand SVG and browser icons
 

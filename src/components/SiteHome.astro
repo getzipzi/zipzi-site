@@ -9,7 +9,7 @@ import { SITE, METADATA } from 'astrowind:config';
 import PageLayout from '~/layouts/PageLayout.astro';
 import Hero from '~/components/widgets/Hero.astro';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
-import editor from '~/assets/images/editor-screenshot.png';
+import editor from '~/assets/images/editor-screenshot.webp';
 import { releasesUrl, repositoryUrl, aiSetupUrl } from '~/utils/product';
 import Button from '~/components/ui/Button.astro';
 const schema = {
@@ -63,8 +63,8 @@ const schema = {
       >
         <Image
           src={editor}
-          alt={t('Zipzi 2D README 中的真实编辑器界面：左侧为猫模型图层，中央显示耳部网格，右侧为属性与参数面板。')}
-          widths={[640, 960, 1440, 2204]}
+          alt={t('Zipzi 2D 编辑器中的角色骨骼动画，画布上选中了骨骼旋转控件，下方显示关键帧时间轴。')}
+          widths={[640, 960, 1440, editor.width]}
           sizes="(max-width: 359px) calc(100vw - 52px), (max-width: 767px) calc(100vw - 60px), (max-width: 1224px) calc(100vw - 112px), 1112px"
           format="webp"
           quality={90}

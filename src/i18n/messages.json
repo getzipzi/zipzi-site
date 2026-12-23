@@ -59,11 +59,11 @@
     "zh-tw": "檢視完整的 Zipzi 編輯器截圖（新分頁）",
     "ko": "Zipzi 편집기 전체 스크린샷 보기(새 탭)"
   },
-  "Zipzi 2D README 中的真实编辑器界面：左侧为猫模型图层，中央显示耳部网格，右侧为属性与参数面板。": {
-    "en": "The actual editor from the Zipzi 2D README: cat model layers on the left, an ear mesh in the center, and properties and parameters on the right.",
-    "ja": "Zipzi 2D README掲載の実際のエディタ。左に猫モデルのレイヤー、中央に耳のメッシュ、右にプロパティとパラメータ。",
-    "zh-tw": "Zipzi 2D README 中的真實編輯器介面：左側為貓模型圖層，中央顯示耳部網格，右側為屬性與參數面板。",
-    "ko": "Zipzi 2D README의 실제 편집기 화면: 왼쪽은 고양이 모델 레이어, 가운데는 귀 메시, 오른쪽은 속성과 파라미터 패널입니다."
+  "Zipzi 2D 编辑器中的角色骨骼动画，画布上选中了骨骼旋转控件，下方显示关键帧时间轴。": {
+    "en": "Character rig animation in the Zipzi 2D editor, with a selected bone rotation control on the canvas and a keyframe timeline below.",
+    "ja": "Zipzi 2Dエディタのキャラクターのボーンアニメーション。キャンバスには選択中のボーン回転ハンドル、下部にはキーフレームのタイムラインが表示されています。",
+    "zh-tw": "Zipzi 2D 編輯器中的角色骨架動畫，畫布上選取了骨骼旋轉控制項，下方顯示關鍵影格時間軸。",
+    "ko": "Zipzi 2D 편집기의 캐릭터 뼈대 애니메이션. 캔버스에 선택된 뼈 회전 핸들이 있고 아래에는 키프레임 타임라인이 표시됩니다."
   },
   "Python 网格创建示例": {
     "en": "Python mesh creation example",
@@ -76,18 +76,6 @@
     "ja": "画像を拡大 ↗",
     "zh-tw": "檢視大圖 ↗",
     "ko": "전체 이미지 보기 ↗"
-  },
-  "真实编辑器 · 网格编辑视图": {
-    "en": "Actual editor · Mesh editing view",
-    "ja": "実際のエディタ · メッシュ編集画面",
-    "zh-tw": "真實編輯器 · 網格編輯檢視",
-    "ko": "실제 편집기 · 메시 편집 화면"
-  },
-  "项目 README / Cat 模型": {
-    "en": "Project README / Cat model",
-    "ja": "プロジェクトREADME / Catモデル",
-    "zh-tw": "專案 README / Cat 模型",
-    "ko": "프로젝트 README / Cat 모델"
   },
   "用界面雕琢。": {
     "en": "Refine with the interface.",
@@ -370,12 +358,6 @@
     "ja": "このページは存在しません。Zipzi 2Dのホームに戻り、2Dモデリングとアニメーションのツールをご覧ください。",
     "zh-tw": "此頁面不存在。返回 Zipzi 2D 官網了解二維建模與動畫工具。",
     "ko": "이 페이지는 존재하지 않습니다. Zipzi 2D 웹사이트로 돌아가 2D 모델링과 애니메이션 도구를 살펴보세요."
-  },
-  "Zipzi 2D README 中的猫模型与网格编辑界面": {
-    "en": "Cat model and mesh editing interface from the Zipzi 2D README",
-    "ja": "Zipzi 2D READMEの猫モデルとメッシュ編集画面",
-    "zh-tw": "Zipzi 2D README 中的貓模型與網格編輯介面",
-    "ko": "Zipzi 2D README의 고양이 모델과 메시 편집 화면"
   },
   "关闭导航": {
     "en": "Close navigation",

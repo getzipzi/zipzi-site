@@ -15,8 +15,8 @@ metadata:
   openGraph:
     images:
       - url: '/media/editor-screenshot.jpg'
-        width: 2204
-        height: 1486
+        width: 1896
+        height: 1272
     type: website
   twitter:
     cardType: summary_large_image
