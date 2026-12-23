@@ -54,6 +54,7 @@ test('All download actions use the stable Releases page and the GitHub text link
     repository,
     releases,
     `${repository}/blob/main/LICENSING.md`,
+    `${repository}/blob/main/crates/zipzi-python/CAPABILITIES.md`,
     `${repository}/blob/main/crates/zipzi-python/client/python/zipzi/docs/getting-started.md`,
     'https://beian.miit.gov.cn/',
   ]);

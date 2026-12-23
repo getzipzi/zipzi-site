@@ -437,18 +437,6 @@
     "zh-tw": "Live2D Cubism Editor",
     "ko": "Live2D Cubism Editor"
   },
-  "开源替代品。": {
-    "en": "Open-source alternative.",
-    "ja": "オープンソースの代替。",
-    "zh-tw": "開源替代品。",
-    "ko": "오픈 소스 대안."
-  },
-  "Zipzi 2D 是开源的 Live2D Cubism Editor 替代品，提供二维建模、网格变形与关键帧动画。用桌面编辑器创作，通过 Python SDK 与 AI Agent 协作，让工作流掌握在自己手中。": {
-    "en": "Zipzi 2D is an open-source Live2D Cubism Editor alternative for 2D modeling, mesh deformation, and keyframe animation. Create in the desktop editor and collaborate with your AI agent through the Python SDK. Make the workflow your own.",
-    "ja": "Zipzi 2Dは、2Dモデリング、メッシュ変形、キーフレームアニメーションのための、Live2D Cubism Editorに代わるオープンソースツールです。デスクトップエディタで制作し、Python SDKを通じてAIエージェントと協働。自分のワークフローをつくれます。",
-    "zh-tw": "Zipzi 2D 是開源的 Live2D Cubism Editor 替代品，提供二維建模、網格變形與關鍵影格動畫。用桌面編輯器創作，透過 Python SDK 與 AI Agent 協作，讓工作流程掌握在自己手中。",
-    "ko": "Zipzi 2D는 2D 모델링, 메시 변형, 키프레임 애니메이션을 위한 오픈 소스 Live2D Cubism Editor 대안입니다. 데스크톱 편집기에서 작업하고 Python SDK로 AI 에이전트와 협업하며 나만의 작업 흐름을 만드세요."
-  },
   "从二维建模，<br />到关键帧动画。": {
     "en": "From 2D modeling,<br />to keyframe animation.",
     "ja": "2Dモデリングから、<br />キーフレームアニメーションへ。",
@@ -461,35 +449,17 @@
     "zh-tw": "在同一個編輯器裡組織圖層、編輯網格、調整參數與製作動畫。<br />為角色、插畫與更多二維內容，建立可控制、可程式化的創作流程。",
     "ko": "하나의 편집기에서 레이어 정리, 메시 편집, 파라미터 조정, 애니메이션 제작까지.<br />캐릭터와 일러스트를 위한 제어 가능하고 프로그래밍 가능한 작업 흐름을 만드세요."
   },
-  "Zipzi 2D 是开源的二维建模与动画编辑器，也是 Live2D Cubism Editor 的替代品。名字来自粤语「摺紙」（zip3 zi2）。Zipzi 是独立项目，与 Live2D Inc. 没有关联或授权、背书关系。": {
-    "en": "Zipzi 2D is an open-source 2D modeling and animation editor and an alternative to Live2D Cubism Editor. Its name comes from Cantonese 摺紙 (zip3 zi2), meaning origami. Zipzi is independent and is not affiliated with, authorized by, or endorsed by Live2D Inc.",
-    "ja": "Zipzi 2Dは、Live2D Cubism Editorに代わるオープンソースの2Dモデリング・アニメーションエディタです。名前は広東語の「摺紙」（zip3 zi2）に由来します。独立したプロジェクトであり、Live2D Inc.との提携、許諾、推奨関係はありません。",
-    "zh-tw": "Zipzi 2D 是開源的二維建模與動畫編輯器，也是 Live2D Cubism Editor 的替代品。名字來自粵語「摺紙」（zip3 zi2）。Zipzi 是獨立專案，與 Live2D Inc. 沒有關聯或授權、背書關係。",
-    "ko": "Zipzi 2D는 오픈 소스 2D 모델링 및 애니메이션 편집기이자 Live2D Cubism Editor의 대안입니다. 이름은 광둥어로 종이접기를 뜻하는 「摺紙」(zip3 zi2)에서 왔습니다. Zipzi는 독립 프로젝트이며 Live2D Inc.와 제휴, 승인 또는 보증 관계가 없습니다."
+  "Live2D Cubism 和 Spine 的开源替代品": {
+    "en": "Open-source alternative to Live2D Cubism and Spine",
+    "ja": "Live2D Cubism と Spine のオープンソース代替ツール",
+    "zh-tw": "Live2D Cubism 和 Spine 的開源替代品",
+    "ko": "Live2D Cubism과 Spine의 오픈 소스 대안"
   },
   "开源二维建模与动画。": {
     "en": "Open-source 2D modeling & animation.",
     "ja": "オープンソースの2Dモデリングとアニメーション。",
     "zh-tw": "開源二維建模與動畫。",
     "ko": "오픈 소스 2D 모델링과 애니메이션."
-  },
-  "Live2D Cubism Editor 的开放替代。": {
-    "en": "An open alternative to Live2D Cubism Editor.",
-    "ja": "Live2D Cubism Editorに代わる、開かれた選択肢。",
-    "zh-tw": "Live2D Cubism Editor 的開放替代。",
-    "ko": "Live2D Cubism Editor를 대신하는 열린 선택."
-  },
-  "开源二维建模与动画 · Live2D Cubism Editor 替代品 | Zipzi 2D": {
-    "en": "Zipzi 2D — Open Source Live2D Cubism Editor Alternative",
-    "ja": "Zipzi 2D — Live2D Cubism Editorに代わるオープンソース2D制作ツール",
-    "zh-tw": "開源二維建模與動畫 · Live2D Cubism Editor 替代品 | Zipzi 2D",
-    "ko": "Zipzi 2D — 오픈 소스 Live2D Cubism Editor 대안"
-  },
-  "Zipzi 2D 是开源的 Live2D Cubism Editor 替代品，支持二维建模、网格变形、关键帧动画与 Python AI 协作。编辑器 GPL、SDK MIT，用开放源码构建自己的创作工作流。下载 macOS 与 Windows Alpha。": {
-    "en": "An open source Live2D Cubism Editor alternative for 2D modeling and animation. GPL editor, MIT SDK, and Python AI workflows. Download the macOS and Windows Alpha.",
-    "ja": "Live2D Cubism Editorに代わるオープンソースの2Dモデリング・アニメーションツール。メッシュ変形、キーフレーム、PythonでのAI協働に対応。GPLエディタとMIT SDKで、自分の制作環境を。macOS・Windows Alpha公開中。",
-    "zh-tw": "Zipzi 2D 是開源的 Live2D Cubism Editor 替代品，支援二維建模、網格變形、關鍵影格動畫與 Python AI 協作。編輯器 GPL、SDK MIT，用開放原始碼打造自己的創作流程。下載 macOS 與 Windows Alpha。",
-    "ko": "2D 모델링과 애니메이션을 위한 오픈 소스 Live2D Cubism Editor 대안. 메시 변형, 키프레임, Python AI 협업을 지원합니다. GPL 편집기와 MIT SDK로 나만의 작업 흐름을 만드세요. macOS·Windows Alpha 다운로드."
   },
   "查看源码与许可 ↗": {
     "en": "Explore source and licensing ↗",
@@ -509,18 +479,6 @@
     "zh-tw": "開放原始碼不代表無條件授權。編輯器採用 GPL-3.0-only，SDK 採用 MIT；修改、再散布與整合時請遵守各元件授權。第三方素材、模型與相依套件保留各自條款。",
     "ko": "오픈 소스에도 라이선스 조건이 있습니다. 편집기는 GPL-3.0-only, SDK는 MIT이며 수정, 재배포, 통합 시 각 구성 요소의 라이선스를 따라야 합니다. 타사 소재, 모델, 의존성에는 각각의 조건이 적용됩니다."
   },
-  "可以直接替换现有 Cubism 项目吗？": {
-    "en": "Can it directly replace my existing Cubism setup?",
-    "ja": "既存のCubism環境をそのまま置き換えられますか？",
-    "zh-tw": "可以直接替換現有 Cubism 專案嗎？",
-    "ko": "기존 Cubism 환경을 바로 대체할 수 있나요?"
-  },
-  "Zipzi 提供独立的开源建模与动画工作流，目前仍处于 Alpha。替代品定位不代表与 Cubism 功能完全对等，也不承诺 Cubism 文件、插件或运行时兼容。迁移前请按实际需求测试。": {
-    "en": "Zipzi offers an independent open-source modeling and animation workflow and is still in Alpha. Being an alternative does not imply feature parity or promise compatibility with Cubism files, plugins, or runtimes. Test your requirements before migrating.",
-    "ja": "Zipziは独立したオープンソースのモデリング・アニメーション環境で、現在はAlpha段階です。代替ツールという位置づけは、機能の完全な同等性やCubismファイル・プラグイン・ランタイムとの互換性を保証するものではありません。移行前に必要な機能をお試しください。",
-    "zh-tw": "Zipzi 提供獨立的開源建模與動畫工作流程，目前仍處於 Alpha。替代品定位不代表與 Cubism 功能完全對等，也不承諾 Cubism 檔案、外掛或執行環境相容。移轉前請依實際需求測試。",
-    "ko": "Zipzi는 독립적인 오픈 소스 모델링·애니메이션 작업 흐름을 제공하며 아직 Alpha 단계입니다. 대안이라는 표현이 기능 동등성이나 Cubism 파일, 플러그인, 런타임 호환성을 보장하지는 않습니다. 이전하기 전에 필요한 기능을 테스트하세요."
-  },
   "二维建模、变形与关键帧动画。": {
     "en": "2D modeling, deformation & animation.",
     "ja": "2Dモデリング、変形、キーフレームアニメーション。",
@@ -539,11 +497,11 @@
     "zh-tw": "開放原始碼，掌握創作自由。",
     "ko": "오픈 소스로 자유롭게 창작하세요."
   },
-  "用开源工作流摆脱对 Cubism 专有授权的依赖。Zipzi 编辑器采用 GPL-3.0-only，SDK 采用 MIT：查看源码、按需修改、集成自己的工具，让二维创作掌握在自己手中。": {
-    "en": "Build an open-source workflow beyond proprietary Cubism licensing. The Zipzi editor is GPL-3.0-only and the SDK is MIT: inspect the source, adapt it to your needs, and integrate your own tools. Take control of your 2D creation workflow.",
-    "ja": "Cubismの独自ライセンスに依存しない、オープンソースの制作フローへ。ZipziエディタはGPL-3.0-only、SDKはMIT。ソースを読み、必要に応じて改良し、自分のツールに組み込めます。2D制作を自分の手に。",
-    "zh-tw": "用開源工作流程擺脫對 Cubism 專有授權的依賴。Zipzi 編輯器採用 GPL-3.0-only，SDK 採用 MIT：檢視原始碼、按需修改、整合自己的工具，讓二維創作掌握在自己手中。",
-    "ko": "Cubism 독점 라이선스에 의존하지 않는 오픈 소스 작업 흐름을 만드세요. Zipzi 편집기는 GPL-3.0-only, SDK는 MIT입니다. 소스를 살펴보고 필요에 맞게 수정하며 나만의 도구를 통합해 2D 창작 흐름을 직접 관리하세요."
+  "Zipzi 编辑器采用 GPL-3.0-only，SDK 采用 MIT。你可以查看源码、按需修改编辑器，并把自己的工具接入创作流程。": {
+    "en": "The Zipzi editor is GPL-3.0-only and the SDK is MIT. Read the source, adapt the editor, and integrate your own tools into your workflow.",
+    "ja": "Zipzi エディターは GPL-3.0-only、SDK は MIT です。ソースを読み、必要に応じてエディターを改良し、自分のツールを制作に組み込めます。",
+    "zh-tw": "Zipzi 編輯器採用 GPL-3.0-only，SDK 採用 MIT。你可以檢視原始碼、按需修改編輯器，並將自己的工具整合到創作流程中。",
+    "ko": "Zipzi 편집기는 GPL-3.0-only, SDK는 MIT입니다. 소스를 확인하고 필요에 맞게 편집기를 수정하거나 자신만의 도구를 작업 흐름에 통합할 수 있습니다."
   },
   "使用 Zipzi 需要购买 Cubism Editor 授权吗？": {
     "en": "Do I need a Cubism Editor license to use Zipzi?",
@@ -557,12 +515,6 @@
     "zh-tw": "Zipzi 是獨立的開源編輯器，使用 Zipzi 本身無需購買 Cubism Editor 授權。如果你的工作流程同時使用 Cubism 軟體、SDK 或第三方模型，這些元件與素材仍需遵循各自的授權條款。",
     "ko": "Zipzi는 독립적인 오픈 소스 편집기입니다. Zipzi 자체를 사용하기 위해 Cubism Editor 라이선스를 구매할 필요는 없습니다. 작업 흐름에서 Cubism 소프트웨어, SDK 또는 타사 모델을 함께 사용한다면 해당 구성 요소와 소재의 라이선스 조건은 계속 적용됩니다."
   },
-  "Live2D Cubism Editor 的开源替代品": {
-    "en": "An open-source alternative to Live2D Cubism Editor",
-    "ja": "Live2D Cubism Editorに代わるオープンソースツール",
-    "zh-tw": "Live2D Cubism Editor 的開源替代品",
-    "ko": "Live2D Cubism Editor의 오픈 소스 대안"
-  },
   "二维建模与动画，": {
     "en": "2D modeling & animation.",
     "ja": "2Dモデリングとアニメーション。",
@@ -575,11 +527,11 @@
     "zh-tw": "從此自由創作。",
     "ko": "더 자유로운 창작을 위해."
   },
-  "从一张画，到一个生动的角色。用网格、变形和关键帧赋予作品生命，用开放源码与 Python SDK 拓展你的创作方式。": {
-    "en": "Turn your artwork into a living character. Shape meshes, build deformers, and animate with keyframes. Go further with open source and a Python SDK.",
-    "ja": "一枚の絵から、生き生きとしたキャラクターへ。メッシュ、デフォーマ、キーフレームで作品に命を吹き込み、オープンソースとPython SDKで制作の幅を広げましょう。",
-    "zh-tw": "從一張畫，到一個生動的角色。用網格、變形和關鍵影格賦予作品生命，用開放原始碼與 Python SDK 拓展你的創作方式。",
-    "ko": "한 장의 그림을 살아 움직이는 캐릭터로. 메시, 디포머, 키프레임으로 작품에 생명을 불어넣고 오픈 소스와 Python SDK로 작업 방식을 확장하세요."
+  "从一张画，到一个生动的角色。用网格变形、参数关键形和骨骼制作动画，再通过 Python SDK 自动化重复操作。": {
+    "en": "Turn your artwork into a character with mesh deformation, parameter keyforms, and bones. Automate repetitive edits with the Python SDK.",
+    "ja": "一枚の絵から、動くキャラクターへ。メッシュ変形、パラメーターのキーフォーム、ボーンでアニメーションをつくり、繰り返す作業は Python SDK で自動化できます。",
+    "zh-tw": "從一張圖，到一個生動的角色。用網格變形、參數關鍵形態和骨骼製作動畫，再透過 Python SDK 自動化重複操作。",
+    "ko": "한 장의 그림을 움직이는 캐릭터로 만들어 보세요. 메시 변형, 파라미터 키폼, 본으로 애니메이션을 만들고 반복 작업은 Python SDK로 자동화할 수 있습니다."
   },
   "创作的每一步，都在你手中。": {
     "en": "Every detail. In your hands.",
@@ -731,11 +683,11 @@
     "zh-tw": "開始自由創作。",
     "ko": "자유로운 창작을 시작하세요."
   },
-  "试试 Cubism 之外的开源选择。下载 Zipzi，用自己的作品体验建模与动画，无需购买 Cubism Editor 授权。": {
-    "en": "Explore an open-source alternative to Cubism. Download Zipzi and try modeling and animation with your own artwork, without purchasing a Cubism Editor license.",
-    "ja": "Cubism以外の、オープンソースという選択肢。Zipziをダウンロードして、自分の作品でモデリングとアニメーションを試しましょう。Cubism Editorのライセンス購入は不要です。",
-    "zh-tw": "試試 Cubism 之外的開源選擇。下載 Zipzi，用自己的作品體驗建模與動畫，無需購買 Cubism Editor 授權。",
-    "ko": "Cubism 밖의 오픈 소스 대안을 만나보세요. Zipzi를 다운로드하고 자신의 작품으로 모델링과 애니메이션을 경험하세요. Cubism Editor 라이선스를 구매할 필요가 없습니다."
+  "导入 PSD 图稿，在 Zipzi 中制作模型和动画。": {
+    "en": "Import PSD artwork and create models and animations in Zipzi.",
+    "ja": "PSD のイラストを読み込み、Zipzi でモデルやアニメーションを制作できます。",
+    "zh-tw": "匯入 PSD 圖稿，在 Zipzi 中製作模型和動畫。",
+    "ko": "PSD 그림을 가져와 Zipzi에서 모델과 애니메이션을 제작하세요."
   },
   "先从一个小作品开始": {
     "en": "Start with a small project",
@@ -809,17 +761,23 @@
     "zh-tw": "可以。你可以直接在編輯器裡製作模型與動畫。AI 協作是可選的：設定好自己的 AI 助手後，用語言描述任務，再在編輯器中檢查結果，不必親自撰寫每一步操作程式碼。",
     "ko": "네. 편집기에서 직접 모델과 애니메이션을 만들 수 있습니다. AI 협업은 선택 사항입니다. 자신의 도우미를 설정한 뒤 말로 작업을 설명하고 편집기에서 결과를 확인하면 됩니다. 모든 작업 코드를 직접 작성할 필요는 없습니다."
   },
-  "已有的 Cubism 作品能直接搬过来吗？": {
-    "en": "Can I bring my existing Cubism work?",
-    "ja": "Cubismの作品をそのまま移せる？",
-    "zh-tw": "已有的 Cubism 作品能直接搬過來嗎？",
-    "ko": "기존 Cubism 작품을 바로 옮길 수 있나요?"
+  "格式与 SDK 能力": {
+    "en": "Format and SDK capabilities",
+    "ja": "対応形式と SDK の機能",
+    "zh-tw": "格式與 SDK 能力",
+    "ko": "파일 형식 및 SDK 기능"
   },
-  "建议先用项目副本测试。Zipzi 仍在 Alpha 阶段，文件、效果和工作流程不保证与 Cubism 完全兼容。先确认你需要的功能，再决定是否迁移。": {
-    "en": "Test a copy of your project first. Zipzi is still in Alpha, and files, effects, and workflows are not guaranteed to be fully compatible with Cubism. Check the features you need before deciding to migrate.",
-    "ja": "まずはプロジェクトのコピーで試してください。ZipziはまだAlpha段階で、ファイル、表現、制作手順のCubismとの完全な互換性は保証していません。必要な機能を確認してから、移行を検討しましょう。",
-    "zh-tw": "建議先用專案副本測試。Zipzi 仍在 Alpha 階段，檔案、效果和工作流程不保證與 Cubism 完全相容。先確認你需要的功能，再決定是否移轉。",
-    "ko": "먼저 프로젝트 사본으로 테스트하세요. Zipzi는 아직 Alpha 단계이며 파일, 효과, 작업 흐름이 Cubism과 완전히 호환된다고 보장하지 않습니다. 필요한 기능을 확인한 뒤 이전을 결정하세요."
+  "可以导入哪些 Live2D Cubism 和 Spine 文件？": {
+    "en": "Which Live2D Cubism and Spine files can I import?",
+    "ja": "Live2D Cubism と Spine のどのファイルを読み込めますか？",
+    "zh-tw": "可以匯入哪些 Live2D Cubism 和 Spine 檔案？",
+    "ko": "어떤 Live2D Cubism 및 Spine 파일을 가져올 수 있나요?"
+  },
+  "Zipzi 可以导入 Live2D Cubism 运行时资源包，以及 Spine JSON 或二进制骨架。支持范围取决于格式和版本。": {
+    "en": "Zipzi imports Live2D Cubism runtime packages and Spine JSON or binary skeletons. Support varies by format and version.",
+    "ja": "Zipzi は Live2D Cubism ランタイムパッケージと Spine の JSON またはバイナリのスケルトンを読み込めます。対応範囲は形式とバージョンによって異なります。",
+    "zh-tw": "Zipzi 可匯入 Live2D Cubism 執行階段資源套件，以及 Spine JSON 或二進位骨架。支援範圍取決於格式和版本。",
+    "ko": "Zipzi는 Live2D Cubism 런타임 패키지와 Spine JSON 또는 바이너리 스켈레톤을 가져올 수 있습니다. 지원 범위는 형식과 버전에 따라 달라집니다."
   },
   "现在适合拿来做正式作品吗？": {
     "en": "Is it ready for production work?",
@@ -833,30 +791,24 @@
     "zh-tw": "目前更適合嘗試新流程和製作小作品。功能與專案格式還在變化；用於重要作品前，請先驗證完整流程，並保留備份。",
     "ko": "현재는 새로운 작업 흐름을 탐색하거나 작은 작품을 만드는 데 더 적합합니다. 기능과 프로젝트 형식이 계속 바뀌고 있으므로 중요한 작품에 사용하기 전에 전체 작업 흐름을 확인하고 백업을 보관하세요."
   },
-  "Zipzi 2D — 开源二维建模与动画 | Live2D Cubism Editor 替代品": {
-    "en": "Zipzi 2D — Open Source Live2D Cubism Editor Alternative",
-    "ja": "Zipzi 2D — オープンソース2D制作 | Live2D Cubism Editorの代替",
-    "zh-tw": "Zipzi 2D — 開源二維建模與動畫 | Live2D Cubism Editor 替代品",
-    "ko": "Zipzi 2D — 오픈 소스 2D 제작 | Live2D Cubism Editor 대안"
-  },
   "查看 AI 协作配置指南": {
     "en": "AI collaboration setup guide",
     "ja": "AI連携の設定ガイドを見る",
     "zh-tw": "查看 AI 協作設定指南",
     "ko": "AI 협업 설정 가이드 보기"
   },
-  "Zipzi 2D — Open Source Live2D Cubism Editor Alternative": {
-    "en": "Zipzi 2D — Open Source Live2D Cubism Editor Alternative",
-    "ja": "Zipzi 2D — オープンソース2D制作 | Live2D Cubism Editorの代替",
-    "zh-tw": "Zipzi 2D — 開源二維建模與動畫 | Live2D Cubism Editor 替代品",
-    "ko": "Zipzi 2D — 오픈 소스 2D 제작 | Live2D Cubism Editor 대안",
-    "zh-cn": "Zipzi 2D — 开源二维建模与动画 | Live2D Cubism Editor 替代品"
+  "Zipzi 2D — Open-Source 2D Animation | Live2D Cubism & Spine": {
+    "en": "Zipzi 2D — Open-Source 2D Animation | Live2D Cubism & Spine",
+    "ja": "Zipzi 2D — オープンソースの2D制作 | Live2D Cubism・Spine",
+    "zh-tw": "Zipzi 2D — 開源二維建模與動畫 | Live2D Cubism 與 Spine",
+    "ko": "Zipzi 2D — 오픈 소스 2D 애니메이션 | Live2D Cubism 및 Spine",
+    "zh-cn": "Zipzi 2D — 开源二维建模与动画 | Live2D Cubism 与 Spine"
   },
-  "An open source Live2D Cubism Editor alternative for 2D modeling and animation. GPL editor, MIT SDK, and Python AI workflows. Download the macOS and Windows Alpha.": {
-    "en": "An open source Live2D Cubism Editor alternative for 2D modeling and animation. GPL editor, MIT SDK, and Python AI workflows. Download the macOS and Windows Alpha.",
-    "ja": "Live2D Cubism Editorに代わるオープンソースの2Dモデリング・アニメーションツール。メッシュ変形、キーフレーム、PythonでのAI協働に対応。GPLエディタとMIT SDKで、自分の制作環境を。macOS・Windows Alpha公開中。",
-    "zh-tw": "Zipzi 2D 是開源的 Live2D Cubism Editor 替代品，支援二維建模、網格變形、關鍵影格動畫與 Python AI 協作。編輯器 GPL、SDK MIT，用開放原始碼打造自己的創作流程。下載 macOS 與 Windows Alpha。",
-    "ko": "2D 모델링과 애니메이션을 위한 오픈 소스 Live2D Cubism Editor 대안. 메시 변형, 키프레임, Python AI 협업을 지원합니다. GPL 편집기와 MIT SDK로 나만의 작업 흐름을 만드세요. macOS·Windows Alpha 다운로드.",
-    "zh-cn": "Zipzi 2D 是开源的 Live2D Cubism Editor 替代品，支持二维建模、网格变形、关键帧动画与 Python AI 协作。编辑器 GPL、SDK MIT，用开放源码构建自己的创作工作流。下载 macOS 与 Windows Alpha。"
+  "Open-source 2D modeling and animation editor. Import Live2D Cubism runtime packages and Spine JSON or binary skeletons.": {
+    "en": "Open-source 2D modeling and animation editor. Import Live2D Cubism runtime packages and Spine JSON or binary skeletons.",
+    "ja": "オープンソースの2Dモデリング・アニメーションエディター。Live2D Cubism ランタイムパッケージと Spine の JSON・バイナリ骨格を読み込めます。",
+    "zh-tw": "開源二維建模與動畫編輯器。可匯入 Live2D Cubism 執行階段資源套件，以及 Spine JSON 或二進位骨架。",
+    "ko": "오픈 소스 2D 모델링 및 애니메이션 편집기입니다. Live2D Cubism 런타임 패키지와 Spine JSON 또는 바이너리 스켈레톤을 가져올 수 있습니다.",
+    "zh-cn": "开源二维建模与动画编辑器。可导入 Live2D Cubism 运行时资源包，以及 Spine JSON 或二进制骨架。"
   }
 }

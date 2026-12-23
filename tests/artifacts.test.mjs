@@ -355,7 +355,10 @@ test('All languages have complete localized content, self canonicals, reciprocal
     const pageTitle = text(elements.find((n) => n.tagName === 'title'));
     assert.equal(pageTitle, expectedTitle);
     assert.equal(pageTitle.match(/Zipzi 2D/g)?.length, 1);
-    assert.match(pageTitle, /Live2D Cubism Editor/);
+    assert.match(pageTitle, /Live2D Cubism.*Spine/);
+    assert.match(description, /Live2D Cubism.*Spine/);
+    assert.match(description, /Spine JSON|Spine の JSON/);
+    assert.match(text(elements.find((n) => attrs(n).class === 'hero-positioning')), /Live2D Cubism.*Spine/);
     for (const [attribute, value] of [
       ['property', 'og:title'],
       ['name', 'twitter:title'],

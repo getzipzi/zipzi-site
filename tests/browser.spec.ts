@@ -4,7 +4,7 @@ import { mkdir } from 'node:fs/promises';
 
 test('browser tab and social titles preserve the filed website name without duplicate suffixes', async ({ page }) => {
   for (const [route, title] of [
-    ['/', 'Zipzi 2D — Open Source Live2D Cubism Editor Alternative'],
+    ['/', 'Zipzi 2D — Open-Source 2D Animation | Live2D Cubism & Spine'],
     ['/missing-title-check', 'Page not found | Zipzi 2D'],
   ]) {
     await page.goto(route);
